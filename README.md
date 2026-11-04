@@ -8,4 +8,4 @@ Flight controller (State estimation, control theory):
 https://github.com/chedinhtrung/FlightControllerNanoV2
 
 See it fly: 
-[![]()](https://www.youtube.com/watch?v=vWL1y871umU)
+https://www.youtube.com/watch?v=vWL1y871umU
